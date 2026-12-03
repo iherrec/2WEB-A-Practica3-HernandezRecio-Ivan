@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="ITAMAE is a traditional Japanese restaurant that offers a unique dining experience with authentic cuisine and exceptional service.">
+    <meta name="author" content="Iván">
+    <title>ITAMAE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Noto+Serif+JP:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="icon" href="img/logoitamae.png" type="image/png">
+    <script src="js/burguer.js" defer></script>
+</head>
+
+<body>
+    <section class="section page-hero" id="menu">
+        <div class="hero__content">
+            <a href="#main-content" class="skip-link">Skip to content</a>
+            <header class="site-header">
+
+                <a href="index.html" aria-label="ITAMAE - HOME">
+                    <img src="img/logoitamae.png" alt="ITAMAE Logo" class="brand__logo" height="100" width="100">
+
+                </a>
+                <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                    <ul class="primary-nav__list">
+                        <li><a href="index.html" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                        <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                        <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                        <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-gold primary-nav__cta primary-nav__cta--menu">
+                        <span>BOOK A TABLE</span>
+                    </a>
+                </nav>
+                <a href="contact.html" class="btn btn-gold primary-nav__cta">
+                    <span>BOOK A TABLE</span>
+                </a>
+                <!-- burger menu -->
+                <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false"
+                    aria-controls="primary-navigation" aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </header>
+            <div class="titles">
+                <h1>MENUS</h1>
+                <h1 class="kanji">献立</h1>
+            </div>
+        </div>
+    </section>
+    <main id="main-content">
+        <section class="section seasonal">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>01</span>Signature and Seasonal</p>
+                    <p class="section-note">THE ARCHITECTURE OF FLAVOR</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>五</span>
+                            <span>味</span>
+                        </div>
+                        <div class="section-titles">
+                            <h1>GOMI</h1>
+                            <h4>“The Five Flavours”</h4>
+                        </div>
+                    </div>
+                </header>
+                <div class="flavours__content">
+                    <p class="content section-lead">Guided by the philosophy of OMAKASE, no two evenings at our counter are ever
+                        identical. While the
+                        majority of each progression evolves daily around dawn’s finest market catch and fleeting
+                        micro-seasons (Shun), five signature creations remain constant anchors across every
+                        tasting—honoring the timeless techniques and foundational flavors that define <span
+                            class="highlight">ITAMAE</span>.
+                    </p>
+
+                    <div class="flavours">
+                        <div class="flavour">
+                            <span class="kanji">甘味</span>
+                            <span class="traslation">“Amami”</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.0001 16.1716L18.3641 10.8076L19.7783 12.2218L12.0001 20L4.22192 12.2218L5.63614 10.8076L11.0001 16.1716V4H13.0001V16.1716Z">
+                                </path>
+                            </svg>
+                            <p>Sweet</p>
+                        </div>
+
+                        <div class="flavour">
+                            <span class="kanji">酸味</span>
+                            <span class="traslation">“Sanmi”</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.0001 16.1716L18.3641 10.8076L19.7783 12.2218L12.0001 20L4.22192 12.2218L5.63614 10.8076L11.0001 16.1716V4H13.0001V16.1716Z">
+                                </path>
+                            </svg>
+                            <p>Acid</p>
+                        </div>
+
+                        <div class="flavour">
+                            <span class="kanji">塩味</span>
+                            <span class="traslation">“Enmi”</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.0001 16.1716L18.3641 10.8076L19.7783 12.2218L12.0001 20L4.22192 12.2218L5.63614 10.8076L11.0001 16.1716V4H13.0001V16.1716Z">
+                                </path>
+                            </svg>
+                            <p>Salty</p>
+                        </div>
+
+                        <div class="flavour">
+                            <span class="kanji">塩味</span>
+                            <span class="traslation">“Nigami”</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.0001 16.1716L18.3641 10.8076L19.7783 12.2218L12.0001 20L4.22192 12.2218L5.63614 10.8076L11.0001 16.1716V4H13.0001V16.1716Z">
+                                </path>
+                            </svg>
+                            <p>Sour</p>
+                        </div>
+
+                        <div class="flavour">
+                            <span class="kanji">旨味</span>
+                            <span class="traslation">“Umami”</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.0001 16.1716L18.3641 10.8076L19.7783 12.2218L12.0001 20L4.22192 12.2218L5.63614 10.8076L11.0001 16.1716V4H13.0001V16.1716Z">
+                                </path>
+                            </svg>
+                            <p>Savory</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="section emblems">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>02</span>The five emblems</p>
+                    <p class="section-note">SIGNATURE WORKS OF THE ITAMAE</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>真</span>
+                            <span>髄</span>
+                        </div>
+                        <div class="section-titles">
+                            <h1>Shinzui</h1>
+                            <h4>"Quintessence"</h4>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="emblems__content">
+                    <p class="introduction section-lead">Selected from our seasonal repertoire, these five emblems embody the essence
+                        of <span class="highlight">ITAMAE</span>. Every
+                        element, from the warmth of the shari to the final brush of aged nikiri, is calibrated to reveal
+                        the <strong>pure character</strong> of the catch</p>
+                    <div class="emblem">
+                        <div class="emblem-info">
+                            <div class="emblem-title">
+                                <h1>Shima Aji & Kinmedai Sashimi</h1>
+                                <h2 class="kanji">島鯵と金目鯛刺身</h2>
+                            </div>
+                            <div class="emblem-data">
+                                <div class="ingredient">
+                                    <span class="ingredient-title">Ingredient</span>
+                                    <p>Wild Striped Jack & Shizuoka Alfonsino</p>
+                                </div>
+                                <div class="technique">
+
+                                    <span class="technique-title">Technique</span>
+                                    <p>Otsukuri — Precision Blade Craft</p>
+                                </div>
+                            </div>
+
+                            <div class="emblem-description">
+                                <span>DESCRIPTION</span>
+                                <p>Thick, deliberate cuts of crisp wild Shima Aji and ruby-fleshed Shizuoka Kinmedai,
+                                    presented over crushed ice in hand-thrown stoneware. Served with freshly grated
+                                    hon-wasabi on sharkskin and aged soy, highlighting how the angle and thickness of a
+                                    single blade stroke reveal clean oceanic sweetness.</p>
+                            </div>
+                            <div class="emblem-origin">
+                                <span>THE ORIGIN</span>
+                                <p>Shaped during early mornings in coastal fish markets alongside veteran itamae, where
+                                    our shokunin trained in hirazukuri and sogizukuri knife work—learning to read the
+                                    grain of each white and deep-water fillet so the blade glides cleanly without
+                                    bruising a single muscle fiber.</p>
+                            </div>
+                        </div>
+                        <div class="emblem-image">
+                            <img src="img/menu/sashimi.jpg" alt="Shima Aji & Kinmedai Sashimi">
+                        </div>
+                    </div>
+
+                    <div class="emblem">
+                        <div class="emblem-image">
+                            <img src="img/menu/nigiri.jpg" alt="Aged Otoro Nigiri">
+                        </div>
+                        <div class="emblem-info">
+                            <div class="emblem-title">
+                                <h1>Aged Otoro Nigiri</h1>
+                                <h2 class="kanji">熟成大とろ</h2>
+                            </div>
+                            <div class="emblem-data">
+                                <div class="ingredient">
+                                    <span class="ingredient-title">Ingredient</span>
+                                    <p>Wild-caught Bluefin Tuna (Chiba)</p>
+                                </div>
+
+                                <div class="technique">
+                                    <span class="technique-title">Technique</span>
+                                    <p>JUKUSEI - Aged Fish Mastery</p>
+                                </div>
+                            </div>
+
+                            <div class="emblem-description">
+                                <span>DESCRIPTION</span>
+                                <p>A single bite that honors the ancient art of Jukusei. The fatty belly of bluefin tuna
+                                    is dry-aged for fourteen days under precise, ice-cold humidity to break down fibers
+                                    and maximize deep natural umami. It is gently brushed with our house-aged nikiri soy
+                                    and served warm over akazu (red vinegar) shari.</p>
+                            </div>
+                            <div class="emblem-origin">
+                                <span>THE ORIGIN</span>
+                                <p>Honed over a decade of silent apprenticeship in traditional Tokyo sushiya, this
+                                    signature piece reflects our taishō’s mastery of time and temperature—an art learned
+                                    by hand, watching aged bluefin otoro transform day by day until its richness melts
+                                    effortlessly against warm akazu rice.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="emblem">
+                        <div class="emblem-info">
+                            <div class="emblem-title">
+                                <h1>Charcoal-Seared Kamasu</h1>
+                                <h2 class="kanji">カマス藁焼き</h2>
+                            </div>
+                            <div class="emblem-data">
+                                <div class="ingredient">
+                                    <span class="ingredient-title">Ingredient</span>
+                                    <p>Japanese Barracuda</p>
+                                </div>
+                                <div class="technique">
+                                    <span class="technique-title">Technique</span>
+                                    <p>Warayaki over Binchotan</p>
+                                </div>
+                            </div>
+
+                            <div class="emblem-description">
+                                <span>DESCRIPTION</span>
+                                <p>Hand-skewered and flash-seared over white Binchotan charcoal and burning rice straw
+                                    at over 1,000°C. The intense heat instantly blisters and caramelizes the skin while
+                                    locking the delicate, translucent flesh inside. Finished with yuzu-ponzu and Kyoto
+                                    scallions for a crisp, smoky contrast.</p>
+                            </div>
+                            <div class="emblem-origin">
+                                <span>THE ORIGIN</span>
+                                <p>Learned during a winter apprenticeship in Kochi—the birthplace of Warayaki—where our
+                                    shokunin trained over open hearths, relying solely on scent and the hiss of embers
+                                    to judge the exact second the skin blisters while the center stays cool and
+                                    pristine.</p>
+                            </div>
+                        </div>
+                        <div class="emblem-image">
+                            <img src="img/menu/brocheta.jpg" alt="Charcoal-Seared Kamasu">
+                        </div>
+                    </div>
+
+                    <div class="emblem">
+                        <div class="emblem-image">
+                            <img src="img/menu/tempura.jpg" alt="Amaebi & Shiso Tempura">
+                        </div>
+                        <div class="emblem-info">
+                            <div class="emblem-title">
+                                <h1>Amaebi & Shiso Tempura</h1>
+                                <h2 class="kanji">甘海老紫蘇天婦羅</h2>
+                            </div>
+                            <div class="emblem-data">
+                                <div class="ingredient">
+                                    <span class="ingredient-title">Ingredient</span>
+                                    <p>Sweet Toyama Shrimp & Shiso Leaf</p>
+                                </div>
+                                <div class="technique">
+                                    <span class="technique-title">Technique</span>
+                                    <p>Agemono — Temperature-Controlled Frying</p>
+                                </div>
+                            </div>
+
+                            <div class="emblem-description">
+                                <span>DESCRIPTION</span>
+                                <p>Sweet Toyama shrimp wrapped in a fragrant green shiso leaf, dipped in an ice-cold
+                                    batter, and flash-fried in pure sesame oil for mere seconds. The extreme thermal
+                                    contrast creates a gossamer-thin, airy shell that seals in the shrimp’s delicate,
+                                    oceanic sweetness without a trace of heaviness.</p>
+                            </div>
+                            <div class="emblem-origin">
+                                <span>THE ORIGIN</span>
+                                <p>Refined during years spent beside veteran tempura-shokunin in Tokyo’s historic
+                                    Nihonbashi district, where our chef mastered the sensory discipline of frying by
+                                    sound—listening to the shifting pitch of moisture escaping the batter to lift each
+                                    piece at its peak crispness.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="emblem">
+                        <div class="emblem-info">
+                            <div class="emblem-title">
+                                <h1>Kobe A5 Dashi Shabu</h1>
+                                <h2 class="kanji">神戸牛出汁しゃぶ</h2>
+                            </div>
+                            <div class="emblem-data">
+                                <div class="ingredient">
+                                    <span class="ingredient-title">Ingredient</span>
+                                    <p>Certified Hyōgo Kobe A5 Ribeye</p>
+                                </div>
+                                <div class="technique">
+                                    <span class="technique-title">Technique</span>
+                                    <p>Nabemono — Gentle Dashi Poaching</p>
+                                </div>
+                            </div>
+
+                            <div class="emblem-description">
+                                <span>DESCRIPTION</span>
+                                <p>Paper-thin ribbons of certified Kobe A5 ribeye gently swished in aromatic konbu and
+                                    bonito dashi for mere seconds until blush-pink. Served in a warmed ceramic bowl with
+                                    wild seasonal mushrooms, Kyoto scallions, and a bright whisper of grated yuzu zest
+                                    that balances the beef’s rich marbling.</p>
+                            </div>
+                            <div class="emblem-origin">
+                                <span>THE ORIGIN</span>
+                                <p>Inspired by his time training in Kyoto’s traditional kaiseki kitchens, where our
+                                    shokunin learned the restraint of ichiban-dashi—using a first-infusion broth so pure
+                                    and delicate it gently coaxes out the sweetness of A5 wagyu without overpowering its
+                                    natural subtlety.</p>
+                            </div>
+                        </div>
+                        <div class="emblem-image">
+                            <img src="img/menu/kobe.jpg" alt="Shima Aji & Kinmedai Sashimi">
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+        <section class="section menus">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>03</span>Degustation menus</p>
+                    <p class="section-note">THE ARCHITECTURE OF A JOURNEY</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>お任</span>
+                            <span>せ</span>
+                        </div>
+                        <div class="section-titles">
+                            <h1>Omakase</h1>
+                            <h4>"I leave it to you"</h4>
+                        </div>
+                    </div>
+                </header>
+                <div class="menus">
+                    <div class="menu short">
+                        <span class="option"><span class="highlight">OPTION A</span> - 7 SERVINGS </span>
+                        <h2>The Shokunin Selection</h2>
+                        <span class="kanji">匠のお任せ</span>
+                        <div class="price">
+                            <span>$165 / 26.350¥ </span>
+                            <p>Optional Sake, Wine and Tea paring + $75 / 12.000¥ </p>
+                        </div>
+                        <p class="introduction">An intimate introduction to our counter philosophy, balancing seasonal
+                            small plates, open-hearth delicacies, and traditional Edomae nigiri.</p>
+
+                        <div class="courses">
+                            <div class="course">
+                                <span class="index">01</span>
+                                <span class="name">Sakizuke</span>
+                                <p class="description">Seasonal appetizer & warm ichiban-dash</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">02</span>
+                                <span class="name">Otsukuri</span>
+                                <p class="description">Two cuts of wild morning-catch sashimi</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">03</span>
+                                <span class="name">Yakimono</span>
+                                <p class="description">Warayaki straw-seared fish over Binchotan</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">04</span>
+                                <span class="name">Agemono</span>
+                                <p class="description">Crisp seasonal tempura with sea salt</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">05</span>
+                                <span class="name">Nigiri (6 Pieces)</span>
+                                <p class="description">Chef’s daily selection over warm akazu rice</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">06</span>
+                                <span class="name">Tamagoyaki & Owan</span>
+                                <p class="description">Castella-style egg & red miso soup</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">07</span>
+                                <span class="name">Mizugashi</span>
+                                <p class="description">Kyoto matcha & seasonal Japanese sweet</p>
+                            </div>
+                        </div>
+                        <p class="policy">*All tasting menus are served exclusively at the counter for the entire party.
+                            Please inform us of any dietary restrictions at least 48 hours prior to your reservation.
+                        </p>
+
+                        <a href="contact.html" class="btn btn-dark">
+                            <span>RESERVE THIS EXPERIENCE</span>
+                        </a>
+                    </div>
+
+                    <div class="menu long">
+                        <span>OPCION B - 12 SERVINGS </span>
+                        <h2>The Grand <span class="highlight">ITAMAE</span> Journey</h2>
+                        <span class="kanji">極みのお任せ</span>
+                        <div class="price">
+                            <span>$240 / 38.350¥ </span>
+                            <p>Optional Sake, Wine and Tea paring + $100 / 16.000¥ </p>
+                        </div>
+                        <p class="introduction">Our complete culinary narrative. A deeper exploration of aged fish, rare
+                            regional shellfish, and certified Hyōgo Kobe A5 beef.</p>
+
+                        <div class="courses">
+                            <div class="course">
+                                <span class="index">01</span>
+                                <span class="name">Sakizuke</span>
+                                <p class="description">Seasonal appetizer & warm ichiban-dash.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">02</span>
+                                <span class="name">Zensai</span>
+                                <p class="description">A trio of bite-sized autumnal delicacies showcasing preservation
+                                    and wild foraging.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">03</span>
+                                <span class="name">Wanmono</span>
+                                <p class="description">Ichiban-dashi soup with sea bass, matsutake mushrooms, and yuzu.
+                                </p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">04</span>
+                                <span class="name">Otsukuri</span>
+                                <p class="description">Shizuoka Kinmedai and Shima Aji with freshly grated hon-wasabi.
+                                </p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">05</span>
+                                <span class="name">Mushimono</span>
+                                <p class="description">Steamed egg custard with freswater eel and ginkgo. </p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">06</span>
+                                <span class="name">Yakimono</span>
+                                <p class="description">Flash-seared barracuda over Binchotan nad rice straw. </p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">07</span>
+                                <span class="name">Agemono</span>
+                                <p class="description">Sweet shrimp tempura and shiso leaf.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">08</span>
+                                <span class="name">Nimono</span>
+                                <p class="description">Tender, slow-braised octopus alongside Kobe A5 ribeye.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">09</span>
+                                <span class="name">Sunomono</span>
+                                <p class="description">Cucumber salad, seaweed and cured octopus.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">10</span>
+                                <span class="name">Nigiri (8 pieces)</span>
+                                <p class="description">Fresh-fish and Kobe A5 selection.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">11</span>
+                                <span class="name">Mizugashi</span>
+                                <p class="description">Seasonal Japanese Wagashi sweet and fresh fruit.</p>
+                            </div>
+
+                            <div class="course">
+                                <span class="index">12</span>
+                                <span class="name">Usucha</span>
+                                <p class="description">Hand-whisked ceremonial Uji matcha tea.</p>
+                            </div>
+                        </div>
+                        <p class="policy">*All tasting menus are served exclusively at the counter for the entire party.
+                            Please inform us of any dietary restrictions at least 48 hours prior to your reservation.
+                        </p>
+
+                        <a href="contact.html" class="btn btn-gold">
+                            <span>RESERVE THIS EXPERIENCE</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section cellar">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>04</span>The cellar</p>
+                    <p class="section-note">ARTISANAL BREWS & COASTAL VINES</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>一</span>
+                            <span>献</span>
+                        </div>
+                        <div class="section-titles">
+                            <h1>Ikkon</h1>
+                            <h4>“A drink offered with hospitality”</h4>
+                        </div>
+                    </div>
+                </header>
+                <div class="beverages__menus">
+
+                    <div class="beverages__menu">
+                        <span class="option"><span class="highlight">SAKE SELECTION</span></span>
+                        <h2>Traditional & Craft</h2>
+                        <span class="kanji">地酒</span>
+
+                        <p class="introduction">A thoughtful curation of artisanal sakes, rare vintages, and ceremonial
+                            teas, chosen to complement the delicate textures and fleeting flavors of our omakase.</p>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Isojiman 'Tokubetsu Honjozo' (Shizuoka)</span>
+                                <span class="price">$75 / 12.000¥</span>
+                            </div>
+                            <p class="description">Light, dry, and exceptionally easy-drinking.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Noguchi Naohiko 'Junmai' (Ishikawa) </span>
+                                <span class="price">$95 / 15.200¥</span>
+                            </div>
+                            <p class="description">Delicate, rich umami with a crisp, earthy finish.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Jikon 'Tokubetsu Junmai' (Mie)</span>
+                                <span class="price">$120 / 19.200¥</span>
+                            </div>
+                            <p class="description">Fresh, fruit-forward with a perfectly balanced acidity.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Aramasa 'No.6 S-Type' (Akita)</span>
+                                <span class="price">$145 / 23.200¥</span>
+                            </div>
+                            <p class="description">Modern, unpasteurized, natural fermentation.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Dassai '23' Junmai Daiginjo (Yamaguchi)</span>
+                                <span class="price">$160 / 25.600¥</span>
+                            </div>
+                            <p class="description">Luxurious, velvety, with notes of melon and peach.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Kokuryu 'Ryu' Daiginjo (Fukui)</span>
+                                <span class="price">$175 / 28.000¥</span>
+                            </div>
+                            <p class="description">Complex, deep, reminiscent of incense and dark fruit.</p>
+                        </div>
+                    </div>
+
+                    <div class="beverages__menu">
+                        <span class="option"><span class="highlight">WINE SELECTION</span></span>
+                        <h2>Champagne & Natural Wines</h2>
+                        <span class="kanji">来た</span>
+
+                        <p class="introduction">An intimate cellar of crisp coastal whites, rare Champagnes, and
+                            expressive natural wines, selected for their bright acidity and quiet harmony with raw and
+                            aged fish.</p>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Krug 'Grande Cuvée' 171ème Édition (Champagne, FR)</span>
+                                <span class="price">$280 / 44.800¥</span>
+                            </div>
+                            <p class="description">Rich, complex, toasted brioche and citrus peel.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Domaine Leflaive Bourgogne Blanc (Burgundy, FR)</span>
+                                <span class="price">$135 / 21.600¥</span>
+                            </div>
+                            <p class="description">Elegant Chardonnay, white flowers and mineral depth.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Radikon 'Slatnik' Orange (Friuli, IT)</span>
+                                <span class="price">$98 / 15.700¥</span>
+                            </div>
+                            <p class="description">Natural, skin-contact, apricot and wild herb notes.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Domaine Tempier Bandol Rouge (Provence, FR)</span>
+                                <span class="price">$110 / 17.600¥</span>
+                            </div>
+                            <p class="description">Robust, dark berries, spice, and velvet tannins.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Ganevat 'Le Saunier' Chardonnay (Jura, FR)</span>
+                                <span class="price">$120 / 19.200¥</span>
+                            </div>
+                            <p class="description">Complex, oxidative style, intense and unforgettable.</p>
+                        </div>
+
+                        <div class="beverage">
+                            <div class="beverage-info">
+                                <span class="name">Egon Müller Scharzhofberger Kabinett (Mosel, DE)</span>
+                                <span class="price">$140 / 22.400¥</span>
+                            </div>
+                            <p class="description">Vibrant Riesling, crisp slate minerality and subtle stone fruit.</p>
+                        </div>
+
+                        
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer__brand">
+            <div class="motto"><span class="kanji">一期一会</span><span>“One time, one meeting”</span></div>
+            <div class="brand__itamae">
+
+                <div class="brand">
+                    <div class="brand__titles">
+                        <div class="brand__title">
+                            <h1>ITAMAE</h1>
+                        </div>
+                        <div class="brand__subtitle">
+                            <h3><span class=kanjis>板前</span>· OMAKASE</h3>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <a href="contact.html" class="btn btn-gold primary-nav__cta">
+                <span>BOOK A TABLE</span>
+            </a>
+        </div>
+
+        <div class="footer__info">
+            <div class="info__content">
+                <h4>SCHEDULE</h4>
+                <span>Thursday - Sunday</span>
+                <span>First seating at 18:00h</span>
+                <span>Second seating at 20:30h</span>
+            </div>
+
+            <div class="info__content">
+                <h4>LOCATION</h4>
+                <span>482-7 Gionmachi Minamigawa,</span>
+                <span>Higashiyama-ku</span>
+                <span>Kyoto 605-0074, Japan</span>
+            </div>
+
+            <div class="info__content">
+                <h4>RESERVATIONS & INQUIRIES </h4>
+                <span>+81 75-555-0194</span>
+                <span>concierge@itamae-kyoto.jp</span>
+            </div>
+
+            <nav class="primary-nav" id="footer-navigation" aria-label="Footer">
+                <ul class="primary-nav__list">
+                    <li><a href="index.html" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                    <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                    <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="footer__copy">
+            <div class="rewards">
+                <div class="michelin">
+                    <img src="img/michelin.png" alt="Michelin Guide Logo" class="michelin__logo" height="50px"
+                        width="80px">
+                    <span>MICHELIN</span>
+                </div>
+                <img src="img/50's.png" alt="50's Logo" class="fifties__logo" height="50px" width="50px">
+            </div>
+            <div class="copy-info">
+                <span> &copy; 2026 ITAMAE KYOTO. All rights reserved.</span>
+                <span>Privacy Policy · Terms of Reservation · Allergen Notice</span>
+
+            </div>
+
+            <ul class="social-list" aria-label="Social Media">
+                <li><a href="https://instagram.com" aria-label="Instagram">In</a></li>
+                <li><a href="https://youtube.com" aria-label="YouTube">Yt</a></li>
+                <li><a href="https://x.com" aria-label="X Social Media">X</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

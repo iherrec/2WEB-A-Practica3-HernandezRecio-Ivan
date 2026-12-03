@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="ITAMAE is a traditional Japanese restaurant that offers a unique dining experience with authentic cuisine and exceptional service.">
+    <meta name="author" content="Iván">
+    <title>ITAMAE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Noto+Serif+JP:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="icon" href="img/logoitamae.png" type="image/png">
+    <script src="js/burguer.js" defer></script>
+</head>
+
+<body>
+    <section class="section page-hero" id="contact">
+        <div class="hero__content">
+            <a href="#main-content" class="skip-link">Skip to content</a>
+            <header class="site-header">
+
+                <a href="index.html" aria-label="ITAMAE - HOME">
+                    <img src="img/logoitamae.png" alt="ITAMAE Logo" class="brand__logo" height="100" width="100">
+
+                </a>
+                <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                    <ul class="primary-nav__list">
+                        <li><a href="index.html" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                        <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                        <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                        <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                    </ul>
+                    <a href="#reserve" class="btn btn-gold primary-nav__cta primary-nav__cta--menu">
+                        <span>BOOK A TABLE</span>
+                    </a>
+                </nav>
+                <a href="#reserve" class="btn btn-gold primary-nav__cta">
+                    <span>BOOK A TABLE</span>
+                </a>
+                <!-- burger menu -->
+                <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false"
+                    aria-controls="primary-navigation" aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </header>
+            <div class="titles">
+                <h1>CONTACT</h1>
+                <h1 class="kanji">献立</h1>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content" id="main-content">
+        <section class="section reserve" id="reserve">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>01</span>Reserve a Table</p>
+                    <!-- <p class="section-note">THE ARCHITECTURE OF FLAVOR</p> -->
+                    <div class="section-title">
+                        <!-- <div class="kanji decoration">
+                                <span>五</span>
+                                <span>味</span>
+                            </div> -->
+                        <div class="section-titles">
+                            <!-- <h1>Get in touch</h1> -->
+                            <!-- <h4>“The Five Flavours”</h4> -->
+                        </div>
+                    </div>
+                </header>
+                <div class="reserve__content">
+                    <form class="form reserve-form">
+                        <div class="form-heading">
+                            <h3>Taste <span class="highlight">ITAMAE's</span> experience.</h3>
+                            <p>Currently booking for spring 2027 — replies within 48 hours. Fields marked <span
+                                    aria-hidden="true">*</span> are required.</p>
+                        </div>
+                        <div class="form-field">
+                            <label for="day">Select Day<span aria-hidden="true">*</span></label>
+                            <input type="text" id="day" name="day" autocomplete="day" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="seating">Select Seating<span aria-hidden="true">*</span></label>
+                            <select id="seating" name="seating" required>
+                                <option value="">Select Seating</option>
+                                <option value="first">18:00</option>
+                                <option value="second">20:30</option>
+                            </select>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="guests">Number of Guests <span aria-hidden="true">*</span></label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select Number of Guests</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="name">Name <span aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="surname">Surname <span aria-hidden="true">*</span></label>
+                            <input type="text" id="surname" name="surname" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="email">Email<span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="requests">Special Requests (Optional)</label>
+                            <textarea id="requests" name="requests" rows="4"></textarea>
+                        </div>
+                        <button class="btn btn-gold form__submit">
+                            BOOK A TABLE
+                            <!-- <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg> -->
+                        </button>
+                    </form>
+                    <img src="img/contact/form-img.jpg" alt="ITAMAE form image - Sake Serving" class="form__image">
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>02</span>Get in Touch</p>
+                    <!-- <p class="section-note">THE ARCHITECTURE OF FLAVOR</p> -->
+                    <div class="section-title">
+                        <!-- <div class="kanji decoration">
+                                <span>五</span>
+                                <span>味</span>
+                            </div> -->
+                        <div class="section-titles">
+                            <!-- <h1>Get in touch</h1> -->
+                            <!-- <h4>“The Five Flavours”</h4> -->
+                        </div>
+                    </div>
+                </header>
+                <div class="contact__content">
+                    <div class="contact__data">
+
+                        <div class="contact__data-heading">
+                            <h1>Inquiries & Correspondence</h1>
+                            <p>Whether you are planning a private counter buyout, inquiring about specific dietary
+                                accommodations, or reaching out regarding press and collaborations, our team welcomes
+                                your message.</p>
+                        </div>
+
+                        <address class="contact__details">
+                            <div class="contact__detail">
+                                <span class="contact__label">Email</span>
+                                <a class="contact__link" href="mailto:concierge@itamae-kyoto.jp">concierge@itamae-kyoto.jp</a>
+                            </div>
+                            <div class="contact__detail">
+                                <span class="contact__label">Telephone</span>
+                                <a class="contact__link" href="tel:+81755550194">+81 75-555-0194</a>
+                            </div>
+                            <div class="contact__detail">
+                                <span class="contact__label">Location</span>
+                                <p>482-7 Gionmachi Minamigawa,<br>Kyoto 605-0074, Japan</p>
+                            </div>
+                            <div class="contact__detail">
+                                <span class="contact__label">Schedule</span>
+                                <p>Thur – Sun,<br>First seating at 18:00<br>Second seating at 20:30</p>
+                            </div>
+
+                        </address>
+                    </div>
+
+                    <div class="form contact-form">
+                        <div class="form-field">
+                            <label for="name">Name <span aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="surname">Surname <span aria-hidden="true">*</span></label>
+                            <input type="text" id="surname" name="surname" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="email">Email<span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field form-field--full">
+                            <label for="requests">Message<span aria-hidden="true">*</span></label>
+                            <textarea id="requests" name="requests" rows="4" required></textarea>
+                        </div>
+
+                        <button class="btn btn-gold form__submit">
+                            SEND MESSAGE
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <section class="section faq">
+                <div class="container">
+                    <header class="section-heading">
+                        <p class="eyebrow"><span>03</span>FAQ</p>
+                        <!-- <p class="section-note">THE ARCHITECTURE OF FLAVOR</p> -->
+                        <div class="section-title">
+                            <!-- <div class="kanji decoration">
+                                    <span>五</span>
+                                    <span>味</span>
+                                </div> -->
+                            <div class="section-titles">
+
+                                <!-- <h4>“The Five Flavours”</h4> -->
+                            </div>
+                        </div>
+                    </header>
+                    <div class="faq__content">
+
+                        <div class="faq__list">
+                            <div class="faq__intro">
+                                <h1>Any Questions?</h1>
+                                <p>Thoughtful preparation ensures a seamless progression. Below are answers to the most
+                                    common inquiries ahead of your seating.</p>
+                            </div>
+                            <details class="faq-item" name="faq">
+                                <summary>Can you accommodate dietary restrictions or allergies?</summary>
+                                <p>Because our omakase relies on daily market fish, seasoned rice, and traditional
+                                    dashi, we
+                                    require at least 48 hours' notice for any dietary restrictions. While we gladly
+                                    adjust
+                                    for
+                                    specific seafood allergies, we are unable to offer vegan, gluten-free, or rice-free
+                                    menus.
+                                </p>
+                            </details>
+                            <details class="faq-item" name="faq">
+                                <summary>What is your dress code?</summary>
+                                <p>Smart elegant attire is requested. We kindly ask guests to refrain from wearing
+                                    sportswear,
+                                    beachwear, or flip-flops. To preserve the delicate aroma of the fish and hinoki
+                                    counter
+                                    for
+                                    everyone, please avoid wearing strong perfumes or colognes.</p>
+                            </details>
+                            <details class="faq-item" name="faq">
+                                <summary>How does the seating schedule work, and what if I arrive late?</summary>
+                                <p>We host two synchronized seatings each evening at 18:00 and 20:30, with every guest
+                                    beginning
+                                    the progression together. Doors open 15 minutes prior to service; arrivals more than
+                                    15
+                                    minutes late may result in missed courses to respect the pacing of the counter.</p>
+                            </details>
+                            <details class="faq-item" name="faq">
+                                <summary>What is your cancellation policy and private counter availability?</summary>
+                                <p>Reservations canceled within 48 hours of the seating time are subject to a fee of
+                                    $150
+                                    per
+                                    guest. For private buyouts of our six-seat counter or special celebrations, please
+                                    reach
+                                    out
+                                    through our inquiry form at least two weeks in advance.</p>
+                            </details>
+                        </div>
+                        <div class="itamae-map">
+                            <svg viewBox="0 0 800 420" role="img"
+                                aria-label="Walking route from Gion-Shijo Station to ITAMAE">
+                                <!-- Fondo -->
+                                <rect width="800" height="420" fill="#141210" />
+                                <!-- Río Kamo (Kamo River) -->
+                                <path d="M 110 0 C 125 140, 95 280, 115 420" fill="none"
+                                    stroke="rgba(176, 146, 106, 0.14)" stroke-width="46" />
+                                <text x="112" y="95" fill="rgba(176, 146, 106, 0.45)" font-size="10" letter-spacing="3"
+                                    transform="rotate(88, 112, 95)">KAMO RIVER</text>
+                                <!-- Calles principales (Shijo-dori y Hanamikoji-dori) -->
+                                <g stroke="rgba(244, 239, 234, 0.12)" fill="none">
+                                    <!-- Shijo-dori (Horizontal) -->
+                                    <line x1="0" y1="160" x2="800" y2="160" stroke-width="14" />
+                                    <!-- Hanamikoji-dori (Vertical) -->
+                                    <line x1="480" y1="0" x2="480" y2="420" stroke-width="12" />
+                                    <!-- Callejón de Gionmachi Minamigawa -->
+                                    <line x1="480" y1="275" x2="640" y2="275" stroke-width="6" />
+                                    <!-- Calles secundarias sutiles -->
+                                    <line x1="290" y1="0" x2="290" y2="420" stroke-width="1" />
+                                    <line x1="640" y1="0" x2="640" y2="420" stroke-width="1" />
+                                    <line x1="0" y1="340" x2="800" y2="340" stroke-width="1" />
+                                </g>
+                                <!-- Nombres de calles -->
+                                <text x="220" y="146" fill="rgba(244, 239, 234, 0.4)" font-size="10"
+                                    letter-spacing="2.5">SHIJO-DORI</text>
+                                <text x="494" y="95" fill="rgba(244, 239, 234, 0.4)" font-size="10"
+                                    letter-spacing="2.5">HANAMIKOJI-DORI</text>
+                                <!-- Ruta guía fija (base tenue) -->
+                                <path d="M 165 160 L 480 160 L 480 275 L 595 275" fill="none"
+                                    stroke="rgba(176, 146, 106, 0.25)" stroke-width="2" stroke-dasharray="4 4" />
+                                <!-- Ruta animada (se dibuja en bucle hacia el restaurante) -->
+                                <path class="route-animated" d="M 165 160 L 480 160 L 480 275 L 595 275" fill="none"
+                                    stroke="#B0926A" stroke-width="2.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <!-- Punto de origen: Estación -->
+                                <g transform="translate(165, 160)">
+                                    <circle r="5" fill="#141210" stroke="#F4EFEA" stroke-width="2" />
+                                    <text x="0" y="24" text-anchor="middle" fill="#F4EFEA" font-size="11"
+                                        letter-spacing="1.5">GION-SHIJO STATION</text>
+                                    <text x="0" y="38" text-anchor="middle" fill="rgba(244, 239, 234, 0.5)"
+                                        font-size="9" letter-spacing="1">EXIT 6 · 4 MIN WALK</text>
+                                </g>
+                                <!-- Punto de destino: ITAMAE -->
+                                <g transform="translate(595, 275)">
+                                    <circle class="pulse-ring" r="14" fill="none" stroke="#B0926A" stroke-width="1.5" />
+                                    <circle r="6" fill="#B0926A" />
+                                    <text x="18" y="-4" fill="#F4EFEA" font-size="13" font-weight="600"
+                                        letter-spacing="2.5">ITAMAE</text>
+                                    <text x="18" y="12" fill="#B0926A" font-size="10" letter-spacing="1.5">462-7
+                                        GIONMACHI</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+    </main>
+    <footer>
+        <div class="footer__brand">
+            <div class="motto"><span class="kanji">一期一会</span><span>“One time, one meeting”</span></div>
+            <div class="brand__itamae">
+
+                <div class="brand">
+                    <div class="brand__titles">
+                        <div class="brand__title">
+                            <h1>ITAMAE</h1>
+                        </div>
+                        <div class="brand__subtitle">
+                            <h3><span class=kanjis>板前</span>· OMAKASE</h3>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <a href="#reserve" class="btn btn-gold primary-nav__cta">
+                <span>BOOK A TABLE</span>
+            </a>
+        </div>
+
+        <div class="footer__info">
+            <div class="info__content">
+                <h4>SCHEDULE</h4>
+                <span>Thursday - Sunday</span>
+                <span>First seating at 18:00h</span>
+                <span>Second seating at 20:30h</span>
+            </div>
+
+            <div class="info__content">
+                <h4>LOCATION</h4>
+                <span>482-7 Gionmachi Minamigawa,</span>
+                <span>Higashiyama-ku</span>
+                <span>Kyoto 605-0074, Japan</span>
+            </div>
+
+            <div class="info__content">
+                <h4>RESERVATIONS & INQUIRIES </h4>
+                <span>+81 75-555-0194</span>
+                <span>concierge@itamae-kyoto.jp</span>
+            </div>
+
+            <nav class="primary-nav" id="footer-navigation" aria-label="Footer">
+                <ul class="primary-nav__list">
+                    <li><a href="index.html" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                    <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                    <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="footer__copy">
+            <div class="rewards">
+                <div class="michelin">
+                    <img src="img/michelin.png" alt="Michelin Guide Logo" class="michelin__logo" height="50px"
+                        width="80px">
+                    <span>MICHELIN</span>
+                </div>
+                <img src="img/50's.png" alt="50's Logo" class="fifties__logo" height="50px" width="50px">
+            </div>
+            <div class="copy-info">
+                <span> &copy; 2026 ITAMAE KYOTO. All rights reserved.</span>
+                <span>Privacy Policy · Terms of Reservation · Allergen Notice</span>
+
+            </div>
+
+            <ul class="social-list" aria-label="Social Media">
+                <li><a href="https://instagram.com" aria-label="Instagram">In</a></li>
+                <li><a href="https://youtube.com" aria-label="YouTube">Yt</a></li>
+                <li><a href="https://x.com" aria-label="X Social Media">X</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

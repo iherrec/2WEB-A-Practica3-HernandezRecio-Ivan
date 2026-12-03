@@ -1,0 +1,374 @@
+.page-hero {
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)),
+        url(../img/contact/contact-hero.jpg);
+}
+
+.reserve {
+
+    .container {
+
+
+
+        .reserve__content {
+
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+            align-items: start;
+            gap: 2rem;
+
+
+
+            img {
+                width: 100%;
+                height: 100%;
+                border: 1px solid var(--gold);
+                border-radius: 10px;
+
+                object-fit: cover;
+                object-position: right center;
+            }
+
+            @media (max-width:1250px) {
+                grid-template-columns: minmax(0, 1fr);
+
+                img {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+.form {
+    height: 100%;
+    background: var(--back-color2);
+    border: 1px solid var(--gold-opac);
+    border-radius: 10px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+
+    .form-heading {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction: column;
+
+        /* gap: 1rem; */
+        h3 {
+            font-size: clamp(1.5rem, 1.333rem + 0.556vw, 2rem);
+        }
+
+        p {
+            font-size: .65rem;
+            line-height: 1.6;
+        }
+    }
+
+    .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+
+        label {
+            text-transform: uppercase;
+            font-size: .8rem;
+            letter-spacing: .1rem;
+
+            span {
+                color: var(--gold);
+            }
+        }
+
+        input,
+        textarea,
+        select {
+            border: 0;
+            border-bottom: 1px solid rgba(18, 18, 18, 0.6);
+            background: transparent;
+            resize: none;
+
+            &:focus-visible {
+                outline: 0;
+                border-bottom: 1px solid var(--gold);
+            }
+        }
+
+        #seating,
+        #guests {
+            font-family: Nouvel-Book;
+
+        }
+    }
+
+    .form-field--full {
+        grid-column: 1 / -1;
+    }
+
+    .form__submit {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+}
+
+.contact__content {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    gap: 2rem;
+
+    @media (max-width: 950px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact__data {
+
+        .contact__details {
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            border-top: 1px solid var(--gold-opac);
+
+            .contact__detail {
+                display: flex;
+                gap: clamp(1.5rem, 1rem + 1.667vw, 3rem);
+                padding-block: 1rem;
+                align-items: center;
+                justify-content: start;
+
+                border-bottom: 1px solid var(--gold-opac);
+
+                span {
+                    letter-spacing: 0.1rem;
+                    font-family: Nouvel-Bold;
+
+                }
+
+                a {
+                    text-decoration: none;
+                    color: black;
+                }
+            }
+        }
+    }
+
+    .contact-form {
+        background: #181715;
+
+        input,
+        textarea,
+        select,
+        label {
+            color: var(--back-color2);
+
+
+            &:focus-visible {
+                outline: 0;
+                border-bottom: 1px solid var(--back-color2);
+            }
+        }
+
+        input,
+        textarea,
+        select {
+            border-bottom: 1px solid var(--back-color2);
+        }
+    }
+}
+
+.faq {
+    .container {
+
+        .faq__content {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+            gap: 2rem;
+
+            .itamae-map {
+                order: -1;
+            }
+
+            @media (max-width: 950px) {
+                grid-template-columns: minmax(0, 1fr);
+
+                .itamae-map {
+                    order: 0;
+                }
+            }
+
+            .faq__list {
+                display: flex;
+                flex-direction: column;
+
+                .faq__intro {
+                    margin-bottom: 1rem;
+                    padding-bottom: 1.5rem;
+                }
+
+                .faq-item {
+                    border-bottom: 1px solid var(--gold-opac);
+                    padding-block: 1rem;
+
+                    &:first-of-type {
+                        border-top: 1px solid var(--gold-opac);
+                    }
+
+                    display: block;
+                    /* para asegurarnos de que se va a animar */
+                    interpolate-size: allow-keywords;
+
+                    summary {
+                        font-weight: 500;
+                        list-style: none;
+                        /* quitamos el triangulito */
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        gap: 1rem;
+                        cursor: pointer;
+
+                        &::after {
+                            content: "+";
+                            font-size: 1.5rem;
+                            font-weight: 300;
+                            transition: transform .2s ease-in-out, color .2s ease;
+
+                        }
+
+                        &::-webkit-details-marker {
+                            display: none;
+                            /*para el safari */
+
+                        }
+
+                        &:hover {
+                            &::after {
+                                color: var(--gold);
+                            }
+                        }
+
+
+                    }
+
+                    &[open] summary::after {
+                        /*Al hacer click en el summary */
+                        transform: rotate(45deg);
+                        color: rgb(168, 5, 5);
+
+                    }
+
+                    p {
+                        font-size: clamp(1rem, 0.958rem + 0.139vw, 1.125rem);
+                        color: var(--note);
+                        line-height: 1.5;
+                        margin-top: 1rem;
+                        max-width: 90%;
+                    }
+
+                    /* Para transicionar la apertura del summary, se hace mediante una media query */
+
+                    @media (prefers-reduced-motion: no-preference) {
+                        &::details-content {
+                            block-size: 0;
+                            /*Por esto tiene que ser display block el contenedor */
+                            overflow: hidden;
+                            transition: block-size .5s ease-in-out,
+                                content-visibility .5s ease allow-discrete;
+
+                        }
+
+                        &[open]::details-content {
+                            block-size: auto;
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+.reserve,
+.contact,
+.faq {
+    .section-heading {
+        margin-bottom: var(--section-space);
+
+        .section-title {
+            display: none;
+        }
+    }
+}
+
+.contact,
+.faq {
+    .contact__data-heading h1,
+    .faq__intro h1 {
+        font-family: "Cormorant Garamond";
+        font-size: clamp(2rem, 1.667rem + 1.111vw, 2.75rem);
+        font-weight: 700;
+        line-height: 1;
+        margin-bottom: .75rem;
+    }
+}
+
+.itamae-map {
+    width: 100%;
+    border: 1px solid rgba(176, 146, 106, 0.25);
+    border-radius: 10px;
+    background-color: #141210;
+    overflow: hidden;
+}
+
+.itamae-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Animación continua del trazado de la ruta */
+.route-animated {
+    stroke-dasharray: 560;
+    stroke-dashoffset: 560;
+    animation: drawRoute 4s ease-in-out infinite;
+}
+
+/* Pulso suave en la ubicación del restaurante */
+.pulse-ring {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: pulseMarker 2.5s ease-out infinite;
+}
+
+@keyframes drawRoute {
+    0% {
+        stroke-dashoffset: 560;
+        opacity: 0.4;
+    }
+
+    55%,
+    85% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+    }
+}
+
+@keyframes pulseMarker {
+    0% {
+        transform: scale(0.6);
+        opacity: 0.9;
+    }
+
+    100% {
+        transform: scale(1.9);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="ITAMAE is a traditional Japanese restaurant that offers a unique dining experience with authentic cuisine and exceptional service.">
+    <meta name="author" content="Iván">
+    <title>ITAMAE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Noto+Serif+JP:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="icon" href="img/logoitamae.png" type="image/png">
+    <script src="js/burguer.js" defer></script>
+</head>
+
+<body>
+    <section class="section hero" id="home">
+        <div class="hero__content">
+            <a href="#main-content" class="skip-link">Skip to content</a>
+            <header class="site-header">
+
+                <a href="#home" aria-label="ITAMAE - HOME">
+                    <img src="img/logoitamae.png" alt="ITAMAE Logo" class="brand__logo" height="100" width="100">
+
+                </a>
+
+
+                <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                    <ul class="primary-nav__list">
+                        <li><a href="#home" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                        <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                        <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                        <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-gold primary-nav__cta primary-nav__cta--menu">
+                        <span>BOOK A TABLE</span>
+                    </a>
+
+
+                </nav>
+                <a href="contact.html" class="btn btn-gold primary-nav__cta">
+                    <span>BOOK A TABLE</span>
+                </a>
+
+                <!-- burger menu -->
+                <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false"
+                    aria-controls="primary-navigation" aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+
+            </header>
+
+            <div class="brand__itamae">
+
+                <div class="brand">
+                    <div class="brand__titles">
+                        <div class="brand__title">
+                            <h1>ITAMAE</h1>
+                        </div>
+                        <div class="brand__subtitle">
+                            <h3><span class=kanjis>板前</span>· OMAKASE</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="brand__motto">
+                    <span>Pure tradition, masterly crafted. An exclusive seat at the chef’s counter.</span>
+                </div>
+
+
+            </div>
+
+            <div class="hero__footer">
+                <div class="hero__footer rewards">
+                    <div class="michelin">
+                        <img src="img/michelin.png" alt="Michelin Guide Logo" class="michelin__logo" height="100px"
+                            width="100px">
+                        <span>MICHELIN</span>
+                    </div>
+                    <img src="img/50's.png" alt="50's Logo" class="fifties__logo" height="100px" width="100px">
+                </div>
+                <div class="hero__footer cta">
+                    <a href="contact.html" class="btn btn-gold">
+                        <span>BOOK A TABLE</span>
+                    </a>
+                    <a href="menu.html" class="btn btn-dark">
+                        <span>CHECK THE MENU</span>
+                    </a>
+                </div>
+
+                <ul class="social-list" aria-label="Social Media">
+                    <li><a href="https://instagram.com" aria-label="Instagram">In</a></li>
+                    <li><a href="https://youtube.com" aria-label="YouTube">Yt</a></li>
+                    <li><a href="https://x.com" aria-label="X Social Media">X</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <main id="main-content">
+        <section class="section about" id="about">
+            <div class="container about__grid">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>01</span> About us</p>
+                    <p class="section-note">THE MEANING BEHIND THE NAME</p>
+                </header>
+
+                <div class="about__body">
+                    <div class="about__content">
+                        <div class="itamae__meaning">
+                            <div class="kanji"><span>板</span><span>前</span></div>
+                            <div class="arrow">
+                                <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M14.107 19.0181L22.7273 10.6369L25 12.8466L12.4999 25L0 12.8466L2.27271 10.6369L10.8928 19.0181V0H14.107V19.0181Z"
+                                        fill="black" />
+                                </svg>
+                                <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M14.107 19.0181L22.7273 10.6369L25 12.8466L12.4999 25L0 12.8466L2.27271 10.6369L10.8928 19.0181V0H14.107V19.0181Z"
+                                        fill="black" />
+                                </svg>
+                            </div>
+
+                            <div class="word"><span>ITA</span><span>MAE</span></div>
+                            <div class="translation"><span>"Board</span><span>"In front of"</span></div>
+                        </div>
+                        <div class="itamae__description">
+                            <p><span>ITAMAE</span> means “in front of the board”. It is the honored title given to a
+                                master Japanese chef. It signifies a craftsperson who has spent decades
+                                <strong>perfecting</strong> the knife, the rice, and the delicate art of omakase right
+                                before the guest's eyes.
+                            </p>
+                            <p>Here, time slows down, and dinner becomes a quiet dialogue between the
+                                <strong>master</strong> and your <strong>senses</strong>.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <img class="img" src="img/about-img.png" alt="About ITAMAE" class="about__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section philosophy">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>02</span> Our Philosophy</p>
+                    <p class="section-note">DEVOTION TO THE UNSEEN DETAIL</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>こだ</span>
+                            <!-- <span></span> -->
+                            <span>わり</span>
+                            <!-- <span></span> -->
+                        </div>
+                        <div class="section-titles">
+                            <h1>KODAWARI</h1>
+                            <h4>"The Uncompromising Pursuit of Perfection"</h4>
+                        </div>
+                    </div>
+                </header>
+                <div class="section-body philosophy__body">
+
+
+                    <p class="section-content section-lead"><span>KODAWARI</span> is our unwritten vow: an unwavering
+                        obsession with detail, a
+                        reverence for raw ingredients, and the refusal to simplify our craft. We do not seek novelty,
+                        but the continuous refinement of tradition until only absolute <span>perfection</span>
+                        remains.<br><br> Every morning begins in quiet discipline—from the precise calibration of aged
+                        vinegars in our shari
+                        to the patient curing of fish caught at dawn. Nothing at our counter is left to chance or rushed
+                        for
+                        convenience; each cut, temperature, and brush of nikiri exists solely to honor the fleeting peak
+                        of
+                        the season.</p>
+
+                </div>
+                <div class="philosophy__footer">
+                    <dl class="philosophy__pillars">
+                        <div class="pillar">
+                            <dt><span class="pillar__number">01</span><span class="pillar__title">Seasonal purity</span>
+                            </dt>
+                            <dd>We honor 'Shun' — serving ingredients only at their absolute peak of seasonal quality.
+                            </dd>
+                        </div>
+                        <div class="pillar">
+                            <dt><span class="pillar__number">02</span><span class="pillar__title">Mastery in
+                                    simplicity</span></dt>
+                            <dd>No unnecessary adornments. Every knife cut and temperature is calculated to elevate pure
+                                flavor.</dd>
+                        </div>
+                        <div class="pillar">
+                            <dt><span class="pillar__number">03</span><span class="pillar__title">All-life
+                                    devotion</span></dt>
+                            <dd>From multi-generational soy reductions to hand-polished rice, zero shortcuts are taken.
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+
+            </div>
+        </section>
+        <section class="section installations">
+            <div class="container">
+                <div class="installations-img">
+                    <img src="img/shop-info.png" alt="ITAMAE Installations" class="installations__img">
+                </div>
+                <div class="installations__content">
+                    <header class="section-heading">
+                        <p class="eyebrow"><span>03</span> Our Installations</p>
+                        <p class="section-note">AN INTIMATE SANCTUARY OF CRAFT</p>
+                        <div class="section-title">
+                            <div class="kanji decoration">
+                                <span>木漏</span>
+                                <span>れ日</span>
+                            </div>
+                            <div class="section-titles">
+                                <h1>KOMOREBI</h1>
+                                <h4>"Sunlight leaking through trees"</h4>
+                            </div>
+                        </div>
+                    </header>
+                    <div class="section-body installations__body">
+                        <p class="first">Stepping into ITAMAE is entering a sanctuary designed to isolate the senses
+                            from the outer world.</p>
+                        <p>Rooted in traditional Japanese minimalism, the space is built around a single, hand-polished
+                            dark walnut counter, illuminated by low, warm accent lights that mimic the subtle glow of
+                            <strong>KOMOREBI</strong> — the sunlight filtering through autumn leaves.
+                        </p>
+                        <p>With only <strong>16 exclusive seats</strong>, the dining room balances privacy and intimacy.
+                            Organic textures of matte charcoal slate, hand-forged ceramic vessels, and natural timber
+                            create an environment of quiet sophistication. </p>
+                        <p>Here, sound is soft, lighting is intentional, and every element of design exists to direct
+                            your focus toward <strong>the master’s hands</strong> and <strong>the art of the
+                                meal.</strong></p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery">
+            <div class="container">
+                <figure class="photo-card entry">
+                    <img src="img/gallery1.jpg" alt="Entrance of ITAMAE">
+                    <figcaption class="photo-card-caption">
+                        <p>Entrance of ITAMAE</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="photo-card counter">
+                    <img src="img/gallery2.png" alt="Counter of ITAMAE" width="1205" height="396">
+                    <figcaption class="photo-card-caption">
+                        <p>Counter of ITAMAE</p>
+                    </figcaption>
+                </figure>
+                <figure class="photo-card seat">
+                    <img src="img/gallery3.png" alt="Customer seat" width="1205" height="396">
+                    <figcaption class="photo-card-caption">
+                        <p>Customer seat</p>
+                    </figcaption>
+                </figure>
+                <figure class="photo-card kitchen">
+                    <img src="img/gallery4.png" alt="Kitchen of ITAMAE" width="1205" height="396">
+                    <figcaption class="photo-card-caption">
+                        <p>Kitchen of ITAMAE</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section experience">
+            <div class="container">
+                <header class="section-heading">
+                    <p class="eyebrow"><span>04</span> Your Experience</p>
+                    <p class="section-note">AN INTIMATE RITUAL AT THE COUNTER</p>
+                    <div class="section-title">
+                        <div class="kanji decoration">
+                            <span>た</span>
+                            <!-- <span></span> -->
+                            <span>び</span>
+                            <!-- <span></span> -->
+                        </div>
+                        <div class="section-titles">
+                            <h1>TABI</h1>
+                            <h4>"Journey"</h4>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="section-body experience__body">
+                    <p class="section-lead">An intimate 120-minute ritual limited to eight guests per seating.</p>
+                    <div class="cards">
+
+                        <dl class="experience__pillars">
+                            <div class="pillar">
+                                <dt><span class="pillar__number">01</span><span class="pillar__title">Arrival &
+                                        Sanctuary</span></dt>
+                                <dd>Guests are welcomed into a serene space designed to leave the outside world behind.
+                                    A moment of absolute calm before taking a seat at our eight-person walnut counter.
+                                </dd>
+                            </div>
+                            <div class="pillar">
+                                <dt><span class="pillar__number">02</span><span class="pillar__title">THE COUNTER
+                                        DIALOGUE</span></dt>
+                                <dd>Seated inches from the cutting board, you witness every knife stroke, ember flare,
+                                    and subtle movement up close—turning dinner into an unhurried, silent dialogue with
+                                    the itamae.</dd>
+                            </div>
+                            <div class="pillar">
+                                <dt><span class="pillar__number">03</span><span class="pillar__title">RITUAL &
+                                        PRECISION</span></dt>
+                                <dd>Every course—from delicate cold appetizers to warm binchotan-grilled elements and
+                                    hand-sculpted Nigiri—is crafted directly before your eyes at precise temperatures.
+                                </dd>
+                            </div>
+                            <div class="pillar">
+                                <dt><span class="pillar__number">04</span><span class="pillar__title">HARMONIOUS
+                                        CLOSE</span></dt>
+                                <dd>The evening concludes with a deep red miso broth (Aka-dashi), artisan sweet
+                                    confections (Wagashi), and freshly whisked ceremonial matcha to complete the
+                                    dialogue.</dd>
+                            </div>
+                        </dl>
+
+                    </div>
+
+                    <a href="menu.html" class="btn btn-gold primary-nav__cta">
+                        <span>CHECK THE MENU</span>
+                    </a>
+
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer__brand">
+            <div class="motto"><span class="kanji">一期一会</span><span>“One time, one meeting”</span></div>
+            <div class="brand__itamae">
+
+                <div class="brand">
+                    <div class="brand__titles">
+                        <div class="brand__title">
+                            <h1>ITAMAE</h1>
+                        </div>
+                        <div class="brand__subtitle">
+                            <h3><span class=kanjis>板前</span>· OMAKASE</h3>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <a href="contact.html" class="btn btn-gold primary-nav__cta">
+                <span>BOOK A TABLE</span>
+            </a>
+        </div>
+
+        <div class="footer__info">
+            <div class="info__content">
+                <h4>SCHEDULE</h4>
+                <span>Thursday - Sunday</span>
+                <span>First seating at 18:00h</span>
+                <span>Second seating at 20:30h</span>
+            </div>
+
+            <div class="info__content">
+                <h4>LOCATION</h4>
+                <span>482-7 Gionmachi Minamigawa,</span>
+                <span>Higashiyama-ku</span>
+                <span>Kyoto 605-0074, Japan</span>
+            </div>
+
+            <div class="info__content">
+                <h4>RESERVATIONS & INQUIRIES </h4>
+                <span>+81 75-555-0194</span>
+                <span>concierge@itamae-kyoto.jp</span>
+            </div>
+
+            <nav class="primary-nav" id="footer-navigation" aria-label="Footer">
+                <ul class="primary-nav__list">
+                    <li><a href="#home" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                    <li><a href="team.html" class="nav-link" data-replace="TEAM"><span>TEAM</span></a></li>
+                    <li><a href="menu.html" class="nav-link" data-replace="MENU"><span>MENU</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="footer__copy">
+            <div class="rewards">
+                <div class="michelin">
+                    <img src="img/michelin.png" alt="Michelin Guide Logo" class="michelin__logo" height="50px"
+                        width="80px">
+                    <span>MICHELIN</span>
+                </div>
+                <img src="img/50's.png" alt="50's Logo" class="fifties__logo" height="50px" width="50px">
+            </div>
+            <div class="copy-info">
+                <span> &copy; 2026 ITAMAE KYOTO. All rights reserved.</span>
+                <span>Privacy Policy · Terms of Reservation · Allergen Notice</span>
+
+            </div>
+
+            <ul class="social-list" aria-label="Social Media">
+                <li><a href="https://instagram.com" aria-label="Instagram">In</a></li>
+                <li><a href="https://youtube.com" aria-label="YouTube">Yt</a></li>
+                <li><a href="https://x.com" aria-label="X Social Media">X</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
